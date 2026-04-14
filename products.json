@@ -1,0 +1,104 @@
+{
+  "whatsappNumber": "+50557150793",
+  "products": [
+    {
+      "id": 1,
+      "name": "Ramo Clash Royale",
+      "series": "Coleccion Tematica",
+      "category": "Ramos Artesanales",
+      "price": 650,
+      "description": "Ramo artesanal inspirado en Clash Royale, elaborado en limpiapipas con personajes y detalles hechos completamente a mano.",
+      "images": [
+        "images/producto-1.webp"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ramo Spider-Man",
+      "series": "Coleccion Tematica",
+      "category": "Ramos Artesanales",
+      "price": 280,
+      "description": "Composicion inspirada en Spider-Man con flor central en tonos rojo y azul, mascara y telarana decorativa de limpiapipas.",
+      "images": [
+        "images/producto-2.webp"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Ramo Brillo Amarillo",
+      "series": "Coleccion Floral",
+      "category": "Ramos Artesanales",
+      "price": 380,
+      "description": "Ramo floral de limpiapipas con lirio, margaritas y tulipanes en tonos amarillos para una presentacion alegre y elegante.",
+      "images": [
+        "images/producto-3.webp"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Ramo Girasol Clasico",
+      "series": "Coleccion Floral",
+      "category": "Ramos Artesanales",
+      "price": 200,
+      "description": "Pieza minimalista con girasol artesanal de limpiapipas, ideal para regalos sencillos con un toque calido y especial.",
+      "images": [
+        "images/producto-4.webp"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Ramo Dulce Multicolor",
+      "series": "Coleccion Creativa",
+      "category": "Ramos Artesanales",
+      "price": 280,
+      "description": "Diseno creativo y colorido con estilo tipo dulce, perfecto para sorprender con una propuesta diferente y divertida.",
+      "images": [
+        "images/producto-5.webp"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Ramo Jardin Rosado",
+      "series": "Coleccion Floral",
+      "category": "Ramos Artesanales",
+      "price": 800,
+      "description": "Arreglo floral en tonos rosados con detalles finos y envoltura romantica, hecho completamente a mano con limpiapipas.",
+      "images": [
+        "images/producto-6.webp"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Ramo Encanto Tricolor",
+      "series": "Coleccion Tematica",
+      "category": "Ramos Artesanales",
+      "price": 450,
+      "description": "Ramo artesanal en tonos rojo, azul y blanco con flores de detalle y envoltura premium, elaborado a mano en limpiapipas para un regalo inolvidable.",
+      "images": [
+        "images/producto-7.webp"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Lirios Eternos: Pasión en Rojo y Blanco",
+      "series": "Coleccion Tematica",
+      "category": "Ramos Artesanales",
+      "price": 550,
+      "description": "Un detalle que nunca se marchita. Este ramo artesanal presenta vibrantes lirios rojos con bordes blancos, hechos 100% a mano con una textura suave y un brillo único. Envuelto en papel decorativo con un mensaje de \"felicidades\", es el regalo perfecto para celebrar un momento especial con una belleza que dura para siempre.",
+      "images": [
+        "images/producto-8.webp"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Tulipanes de Luz: Un Destello Eterno",
+      "series": "Coleccion Tematica",
+      "category": "Ramos Artesanales",
+      "price": 900,
+      "description": "Ilumina el corazón de alguien especial con este ramo único. Son tulipanes artesanales en un suave tono salmón, elaborados a mano y equipados con luces LED internas que crean un resplandor acogedor y mágico. Es más que un ramo; es una lámpara decorativa de flores eternas que mantendrá vivo cualquier recuerdo, de día y de noche.",
+      "images": [
+        "images/producto-9.webp"
+      ]
+    }
+  ]
+}

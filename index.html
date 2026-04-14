@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Details With Love: ramos artesanales de limpiapipas con pedidos directos por WhatsApp.">
+    <title>Details With Love | Catalogo Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app">
+        <section id="home-view" class="view">
+            <header class="catalog-header">
+                <p class="eyebrow">Catalogo Digital</p>
+                <div class="brand">Details With Love</div>
+                <p class="intro">
+                    Ramos artesanales elaborados completamente a mano con limpiapipas, pensados para regalar momentos unicos con estilo, color y un acabado delicado.
+                </p>
+            </header>
+            <section class="product-grid" id="product-grid" aria-live="polite"></section>
+            <footer class="catalog-footer">
+                <p>
+                    Catalogo digital por <span>Alfaro Catalogs</span>.
+                    <a id="creator-contact-link" href="#" target="_blank" rel="noopener">Quiero uno para mi negocio</a>
+                </p>
+            </footer>
+        </section>
+
+        <section id="detail-view" class="view hidden" aria-live="polite">
+            <button id="back-btn" class="btn btn-secondary" type="button" style="margin-bottom: 12px;">← Volver al catalogo</button>
+
+            <header class="detail-header">
+                <p class="eyebrow" id="detail-series"></p>
+                <h2 class="detail-title" id="detail-name"></h2>
+                <p class="price" id="detail-price"></p>
+            </header>
+
+            <section class="carousel" aria-label="Galeria del producto">
+                <div class="carousel-stage" id="carousel-stage"></div>
+                <div class="dots" id="carousel-dots"></div>
+            </section>
+
+            <p class="detail-description" id="detail-description"></p>
+
+            <div class="fixed-order">
+                <a id="detail-order" class="btn btn-primary" href="#" target="_blank" rel="noopener">Ordenar por WhatsApp</a>
+            </div>
+        </section>
+
+        <div id="image-lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Vista ampliada del producto">
+            <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Cerrar imagen">×</button>
+            <img id="lightbox-image" src="" alt="">
+        </div>
+    </main>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
